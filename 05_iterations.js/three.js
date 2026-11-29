@@ -23,3 +23,19 @@ map.set('USA', "United States of America");
 map.set('Fr', "France");
 
 console.log(map);
+
+
+for(const [key, value] of map){
+    console.log(key, ':-', value);
+}
+
+
+const myObject = {
+    'game1': 'Valorant',
+    'game2': 'GTA'
+}
+
+// for(const [key, value] of myObject){
+//     console.log(key, ':-', value);
+// }
+
