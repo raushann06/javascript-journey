@@ -14,7 +14,7 @@ const coding = ["js", "ruby", "java", "python", "cpp"];
 
 // coding.forEach(printMe);
 
-// coding.forEach((item, index, arr) => {
-//     console.log(item, index, arr);
-// })
+coding.forEach((item, index, arr) => {
+    console.log(item, index, arr);
+})
 
